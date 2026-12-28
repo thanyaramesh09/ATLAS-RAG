@@ -1,0 +1,6 @@
+# Finance and procurement
+## Expense reimbursement
+Expense claims must be submitted within 30 calendar days of the purchase. Original receipts are mandatory for claims above INR 500. Approved claims are paid in the next monthly payroll cycle. The FIN-EXPENSE queue handles reimbursement questions. Business meal reimbursement is capped at INR 1,500 per person.
+
+## Procurement
+Purchases above INR 50,000 require Finance approval and two vendor quotes. Software subscriptions require a security assessment before purchase. Purchase orders are generated through the Procurement Portal. Vendors must be onboarded before an invoice can be paid.

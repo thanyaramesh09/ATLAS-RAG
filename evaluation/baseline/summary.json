@@ -1,0 +1,77 @@
+{
+  "evaluation": "offline heuristic/extractive baseline",
+  "results": [
+    {
+      "strategy": "fixed",
+      "mode": "hybrid",
+      "cases": 60,
+      "chunks": 26,
+      "abstentions": 4,
+      "correctness": 0.9,
+      "faithfulness": 1.0,
+      "retrieval_recall": 1.0,
+      "retrieval_precision": 0.2145,
+      "citation_accuracy": 1.0
+    },
+    {
+      "strategy": "fixed",
+      "mode": "dense",
+      "cases": 60,
+      "chunks": 26,
+      "abstentions": 4,
+      "correctness": 0.9,
+      "faithfulness": 1.0,
+      "retrieval_recall": 1.0,
+      "retrieval_precision": 0.2145,
+      "citation_accuracy": 1.0
+    },
+    {
+      "strategy": "recursive",
+      "mode": "hybrid",
+      "cases": 60,
+      "chunks": 26,
+      "abstentions": 4,
+      "correctness": 0.9,
+      "faithfulness": 1.0,
+      "retrieval_recall": 1.0,
+      "retrieval_precision": 0.2145,
+      "citation_accuracy": 1.0
+    },
+    {
+      "strategy": "recursive",
+      "mode": "dense",
+      "cases": 60,
+      "chunks": 26,
+      "abstentions": 4,
+      "correctness": 0.9,
+      "faithfulness": 1.0,
+      "retrieval_recall": 1.0,
+      "retrieval_precision": 0.2145,
+      "citation_accuracy": 1.0
+    },
+    {
+      "strategy": "semantic",
+      "mode": "hybrid",
+      "cases": 60,
+      "chunks": 30,
+      "abstentions": 4,
+      "correctness": 0.9,
+      "faithfulness": 1.0,
+      "retrieval_recall": 1.0,
+      "retrieval_precision": 0.2509,
+      "citation_accuracy": 1.0
+    },
+    {
+      "strategy": "semantic",
+      "mode": "dense",
+      "cases": 60,
+      "chunks": 30,
+      "abstentions": 4,
+      "correctness": 0.9,
+      "faithfulness": 1.0,
+      "retrieval_recall": 1.0,
+      "retrieval_precision": 0.2473,
+      "citation_accuracy": 1.0
+    }
+  ]
+}

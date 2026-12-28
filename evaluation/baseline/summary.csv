@@ -1,0 +1,7 @@
+strategy,mode,cases,chunks,abstentions,correctness,faithfulness,retrieval_recall,retrieval_precision,citation_accuracy
+fixed,hybrid,60,26,4,0.9,1.0,1.0,0.2145,1.0
+fixed,dense,60,26,4,0.9,1.0,1.0,0.2145,1.0
+recursive,hybrid,60,26,4,0.9,1.0,1.0,0.2145,1.0
+recursive,dense,60,26,4,0.9,1.0,1.0,0.2145,1.0
+semantic,hybrid,60,30,4,0.9,1.0,1.0,0.2509,1.0
+semantic,dense,60,30,4,0.9,1.0,1.0,0.2473,1.0

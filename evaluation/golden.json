@@ -1,0 +1,886 @@
+[
+  {
+    "id": "q01",
+    "type": "lookup",
+    "question": "What is the maximum API page size?",
+    "expected": "100 records",
+    "expected_terms": [
+      "100 records"
+    ],
+    "sources": [
+      {
+        "document": "engineering.md",
+        "section": "API conventions"
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "type": "lookup",
+    "question": "When do Idempotency-Key keys expire?",
+    "expected": "24 hours",
+    "expected_terms": [
+      "24 hours"
+    ],
+    "sources": [
+      {
+        "document": "engineering.md",
+        "section": "API conventions"
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "type": "lookup",
+    "question": "What is the default API timeout?",
+    "expected": "30 seconds",
+    "expected_terms": [
+      "30 seconds"
+    ],
+    "sources": [
+      {
+        "document": "engineering.md",
+        "section": "API conventions"
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "type": "lookup",
+    "question": "How long are JWT bearer tokens valid?",
+    "expected": "60 minutes",
+    "expected_terms": [
+      "60 minutes"
+    ],
+    "sources": [
+      {
+        "document": "engineering.md",
+        "section": "API conventions"
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "type": "lookup",
+    "question": "What HTTP status is returned for successful create operations?",
+    "expected": "HTTP 201",
+    "expected_terms": [
+      "HTTP 201"
+    ],
+    "sources": [
+      {
+        "document": "engineering.md",
+        "section": "API conventions"
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "type": "lookup",
+    "question": "How many engineer approvals are required for a pull request?",
+    "expected": "two engineer approvals",
+    "expected_terms": [
+      "two engineer approvals"
+    ],
+    "sources": [
+      {
+        "document": "engineering.md",
+        "section": "Code reviews"
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "type": "lookup",
+    "question": "Which team approves authentication changes?",
+    "expected": "Security team",
+    "expected_terms": [
+      "Security team"
+    ],
+    "sources": [
+      {
+        "document": "engineering.md",
+        "section": "Code reviews"
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "type": "lookup",
+    "question": "What Python version is recommended for development?",
+    "expected": "3.12",
+    "expected_terms": [
+      "3.12"
+    ],
+    "sources": [
+      {
+        "document": "engineering.md",
+        "section": "Development environments"
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "type": "lookup",
+    "question": "Which local API port is recommended?",
+    "expected": "8080",
+    "expected_terms": [
+      "8080"
+    ],
+    "sources": [
+      {
+        "document": "engineering.md",
+        "section": "Development environments"
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "lookup",
+    "question": "Where should local secrets be stored?",
+    "expected": ".env",
+    "expected_terms": [
+      ".env"
+    ],
+    "sources": [
+      {
+        "document": "engineering.md",
+        "section": "Development environments"
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "lookup",
+    "question": "When does privileged production access expire?",
+    "expected": "90 days",
+    "expected_terms": [
+      "90 days"
+    ],
+    "sources": [
+      {
+        "document": "security.md",
+        "section": "Access control"
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "type": "lookup",
+    "question": "How quickly is access revoked for departing employees?",
+    "expected": "four hours",
+    "expected_terms": [
+      "four hours"
+    ],
+    "sources": [
+      {
+        "document": "security.md",
+        "section": "Access control"
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "type": "lookup",
+    "question": "Is MFA mandatory for contractors?",
+    "expected": "mandatory",
+    "expected_terms": [
+      "mandatory"
+    ],
+    "sources": [
+      {
+        "document": "security.md",
+        "section": "Access control"
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "type": "lookup",
+    "question": "What data classification includes payment card information?",
+    "expected": "Restricted",
+    "expected_terms": [
+      "Restricted"
+    ],
+    "sources": [
+      {
+        "document": "security.md",
+        "section": "Data classification"
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "type": "lookup",
+    "question": "Where should security incidents be reported?",
+    "expected": "SECURITY-INCIDENT",
+    "expected_terms": [
+      "SECURITY-INCIDENT"
+    ],
+    "sources": [
+      {
+        "document": "security.md",
+        "section": "Security incident response"
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "type": "lookup",
+    "question": "When is the security post-incident review due?",
+    "expected": "five business days",
+    "expected_terms": [
+      "five business days"
+    ],
+    "sources": [
+      {
+        "document": "security.md",
+        "section": "Security incident response"
+      }
+    ]
+  },
+  {
+    "id": "q17",
+    "type": "lookup",
+    "question": "What proportion of traffic is sent to the canary?",
+    "expected": "10 percent",
+    "expected_terms": [
+      "10 percent"
+    ],
+    "sources": [
+      {
+        "document": "platform.md",
+        "section": "Deployments"
+      }
+    ]
+  },
+  {
+    "id": "q18",
+    "type": "lookup",
+    "question": "How long does the canary run?",
+    "expected": "15 minutes",
+    "expected_terms": [
+      "15 minutes"
+    ],
+    "sources": [
+      {
+        "document": "platform.md",
+        "section": "Deployments"
+      }
+    ]
+  },
+  {
+    "id": "q19",
+    "type": "lookup",
+    "question": "At what rollout error rate is an automatic rollback triggered?",
+    "expected": "2 percent",
+    "expected_terms": [
+      "2 percent"
+    ],
+    "sources": [
+      {
+        "document": "platform.md",
+        "section": "Deployments"
+      }
+    ]
+  },
+  {
+    "id": "q20",
+    "type": "lookup",
+    "question": "Who approves Friday deployments?",
+    "expected": "platform lead",
+    "expected_terms": [
+      "platform lead"
+    ],
+    "sources": [
+      {
+        "document": "platform.md",
+        "section": "Deployments"
+      }
+    ]
+  },
+  {
+    "id": "q21",
+    "type": "lookup",
+    "question": "How long are centralized logs searchable?",
+    "expected": "30 days",
+    "expected_terms": [
+      "30 days"
+    ],
+    "sources": [
+      {
+        "document": "platform.md",
+        "section": "Observability"
+      }
+    ]
+  },
+  {
+    "id": "q22",
+    "type": "lookup",
+    "question": "What is the customer-facing uptime target?",
+    "expected": "99.9 percent",
+    "expected_terms": [
+      "99.9 percent"
+    ],
+    "sources": [
+      {
+        "document": "platform.md",
+        "section": "Observability"
+      }
+    ]
+  },
+  {
+    "id": "q23",
+    "type": "lookup",
+    "question": "When do production database backups run?",
+    "expected": "02:00 UTC",
+    "expected_terms": [
+      "02:00 UTC"
+    ],
+    "sources": [
+      {
+        "document": "platform.md",
+        "section": "Backups and recovery"
+      }
+    ]
+  },
+  {
+    "id": "q24",
+    "type": "lookup",
+    "question": "How long are database backups retained?",
+    "expected": "35 days",
+    "expected_terms": [
+      "35 days"
+    ],
+    "sources": [
+      {
+        "document": "platform.md",
+        "section": "Backups and recovery"
+      }
+    ]
+  },
+  {
+    "id": "q25",
+    "type": "lookup",
+    "question": "What is the recovery time objective?",
+    "expected": "four hours",
+    "expected_terms": [
+      "four hours"
+    ],
+    "sources": [
+      {
+        "document": "platform.md",
+        "section": "Backups and recovery"
+      }
+    ]
+  },
+  {
+    "id": "q26",
+    "type": "lookup",
+    "question": "How many annual paid leave days do employees receive?",
+    "expected": "20 days",
+    "expected_terms": [
+      "20 days"
+    ],
+    "sources": [
+      {
+        "document": "hr.md",
+        "section": "Leave and attendance"
+      }
+    ]
+  },
+  {
+    "id": "q27",
+    "type": "lookup",
+    "question": "How much annual leave can carry forward?",
+    "expected": "five days",
+    "expected_terms": [
+      "five days"
+    ],
+    "sources": [
+      {
+        "document": "hr.md",
+        "section": "Leave and attendance"
+      }
+    ]
+  },
+  {
+    "id": "q28",
+    "type": "lookup",
+    "question": "How long does the buddy program last?",
+    "expected": "30 days",
+    "expected_terms": [
+      "30 days"
+    ],
+    "sources": [
+      {
+        "document": "hr.md",
+        "section": "Onboarding"
+      }
+    ]
+  },
+  {
+    "id": "q29",
+    "type": "lookup",
+    "question": "When must security awareness training be completed?",
+    "expected": "14 days",
+    "expected_terms": [
+      "14 days"
+    ],
+    "sources": [
+      {
+        "document": "hr.md",
+        "section": "Onboarding"
+      }
+    ]
+  },
+  {
+    "id": "q30",
+    "type": "lookup",
+    "question": "How much is the annual learning budget?",
+    "expected": "INR 30,000",
+    "expected_terms": [
+      "INR 30,000"
+    ],
+    "sources": [
+      {
+        "document": "hr.md",
+        "section": "Learning and development"
+      }
+    ]
+  },
+  {
+    "id": "q31",
+    "type": "lookup",
+    "question": "What evidence is required for certification exam reimbursement?",
+    "expected": "passing result and receipt",
+    "expected_terms": [
+      "passing result and receipt"
+    ],
+    "sources": [
+      {
+        "document": "hr.md",
+        "section": "Learning and development"
+      }
+    ]
+  },
+  {
+    "id": "q32",
+    "type": "lookup",
+    "question": "What is the expense claim submission deadline?",
+    "expected": "30 calendar days",
+    "expected_terms": [
+      "30 calendar days"
+    ],
+    "sources": [
+      {
+        "document": "finance.txt",
+        "section": "Expense reimbursement"
+      }
+    ]
+  },
+  {
+    "id": "q33",
+    "type": "lookup",
+    "question": "At what amount are original receipts mandatory?",
+    "expected": "INR 500",
+    "expected_terms": [
+      "INR 500"
+    ],
+    "sources": [
+      {
+        "document": "finance.txt",
+        "section": "Expense reimbursement"
+      }
+    ]
+  },
+  {
+    "id": "q34",
+    "type": "lookup",
+    "question": "What is the business meal reimbursement cap?",
+    "expected": "INR 1,500",
+    "expected_terms": [
+      "INR 1,500"
+    ],
+    "sources": [
+      {
+        "document": "finance.txt",
+        "section": "Expense reimbursement"
+      }
+    ]
+  },
+  {
+    "id": "q35",
+    "type": "lookup",
+    "question": "What is the purchase threshold for Finance approval?",
+    "expected": "INR 50,000",
+    "expected_terms": [
+      "INR 50,000"
+    ],
+    "sources": [
+      {
+        "document": "finance.txt",
+        "section": "Procurement"
+      }
+    ]
+  },
+  {
+    "id": "q36",
+    "type": "lookup",
+    "question": "What is the first-response SLA for P2 support issues?",
+    "expected": "one hour",
+    "expected_terms": [
+      "one hour"
+    ],
+    "sources": [
+      {
+        "document": "support.html",
+        "section": "Support priorities"
+      }
+    ]
+  },
+  {
+    "id": "q37",
+    "type": "lookup",
+    "question": "What should users do for AUTH_TOKEN_EXPIRED?",
+    "expected": "sign in again",
+    "expected_terms": [
+      "sign in again"
+    ],
+    "sources": [
+      {
+        "document": "support.html",
+        "section": "Known errors"
+      }
+    ]
+  },
+  {
+    "id": "q38",
+    "type": "lookup",
+    "question": "What does DB_CONN_TIMEOUT indicate?",
+    "expected": "database connection pool exhaustion",
+    "expected_terms": [
+      "database connection pool exhaustion"
+    ],
+    "sources": [
+      {
+        "document": "support.html",
+        "section": "Known errors"
+      }
+    ]
+  },
+  {
+    "id": "q39",
+    "type": "lookup",
+    "question": "Where do agents escalate P1 issues?",
+    "expected": "INCIDENTS",
+    "expected_terms": [
+      "INCIDENTS"
+    ],
+    "sources": [
+      {
+        "document": "support.html",
+        "section": "Escalation"
+      }
+    ]
+  },
+  {
+    "id": "q40",
+    "type": "lookup",
+    "question": "How often must the incident commander provide customer updates?",
+    "expected": "30 minutes",
+    "expected_terms": [
+      "30 minutes"
+    ],
+    "sources": [
+      {
+        "document": "support.html",
+        "section": "Escalation"
+      }
+    ]
+  },
+  {
+    "id": "q41",
+    "type": "lookup",
+    "question": "How many guests can workspace admins invite?",
+    "expected": "25 guests",
+    "expected_terms": [
+      "25 guests"
+    ],
+    "sources": [
+      {
+        "document": "product.md",
+        "section": "Workspace settings"
+      }
+    ]
+  },
+  {
+    "id": "q42",
+    "type": "lookup",
+    "question": "What export formats are supported for workspace reports?",
+    "expected": "CSV or JSON",
+    "expected_terms": [
+      "CSV or JSON"
+    ],
+    "sources": [
+      {
+        "document": "product.md",
+        "section": "Workspace settings"
+      }
+    ]
+  },
+  {
+    "id": "q43",
+    "type": "lookup",
+    "question": "How long can deleted workspace reports be restored?",
+    "expected": "seven days",
+    "expected_terms": [
+      "seven days"
+    ],
+    "sources": [
+      {
+        "document": "product.md",
+        "section": "Workspace settings"
+      }
+    ]
+  },
+  {
+    "id": "q44",
+    "type": "lookup",
+    "question": "What is the webhook signing algorithm?",
+    "expected": "HMAC-SHA256",
+    "expected_terms": [
+      "HMAC-SHA256"
+    ],
+    "sources": [
+      {
+        "document": "product.md",
+        "section": "Integrations"
+      }
+    ]
+  },
+  {
+    "id": "q45",
+    "type": "lookup",
+    "question": "How many times do webhook deliveries retry?",
+    "expected": "three times",
+    "expected_terms": [
+      "three times"
+    ],
+    "sources": [
+      {
+        "document": "product.md",
+        "section": "Integrations"
+      }
+    ]
+  },
+  {
+    "id": "q46",
+    "type": "lookup",
+    "question": "What queue accepts customer data access requests?",
+    "expected": "PRIVACY-REQUEST",
+    "expected_terms": [
+      "PRIVACY-REQUEST"
+    ],
+    "sources": [
+      {
+        "document": "privacy.md",
+        "section": "Data requests"
+      }
+    ]
+  },
+  {
+    "id": "q47",
+    "type": "lookup",
+    "question": "What is the internal target for verified data access requests?",
+    "expected": "15 business days",
+    "expected_terms": [
+      "15 business days"
+    ],
+    "sources": [
+      {
+        "document": "privacy.md",
+        "section": "Data requests"
+      }
+    ]
+  },
+  {
+    "id": "q48",
+    "type": "lookup",
+    "question": "How often are internal policy documents reviewed?",
+    "expected": "six months",
+    "expected_terms": [
+      "six months"
+    ],
+    "sources": [
+      {
+        "document": "privacy.md",
+        "section": "Document lifecycle"
+      }
+    ]
+  },
+  {
+    "id": "q49",
+    "type": "multi_hop",
+    "question": "What does E_UPLOAD_413 mean and what is the gateway upload limit?",
+    "expected": "File exceeds gateway upload limit; 10 MB.",
+    "expected_terms": [
+      "larger",
+      "10 MB"
+    ],
+    "sources": [
+      {
+        "document": "support.html",
+        "section": "Known errors"
+      },
+      {
+        "document": "engineering.md",
+        "section": "API conventions"
+      }
+    ]
+  },
+  {
+    "id": "q50",
+    "type": "multi_hop",
+    "question": "What is the P1 first-response SLA and how frequently are customer status updates sent?",
+    "expected": "15 minutes; 30 minutes.",
+    "expected_terms": [
+      "15 minutes",
+      "30 minutes"
+    ],
+    "sources": [
+      {
+        "document": "support.html",
+        "section": "Support priorities"
+      },
+      {
+        "document": "support.html",
+        "section": "Escalation"
+      }
+    ]
+  },
+  {
+    "id": "q51",
+    "type": "multi_hop",
+    "question": "Which team approves authentication changes and who approves privileged production access?",
+    "expected": "Security team approves both.",
+    "expected_terms": [
+      "Security team"
+    ],
+    "sources": [
+      {
+        "document": "engineering.md",
+        "section": "Code reviews"
+      },
+      {
+        "document": "security.md",
+        "section": "Access control"
+      }
+    ]
+  },
+  {
+    "id": "q52",
+    "type": "multi_hop",
+    "question": "How long are logs searchable and what identifier correlates API request logs?",
+    "expected": "30 days; request_id or X-Request-ID.",
+    "expected_terms": [
+      "30 days",
+      "request_id"
+    ],
+    "sources": [
+      {
+        "document": "platform.md",
+        "section": "Observability"
+      },
+      {
+        "document": "engineering.md",
+        "section": "API conventions"
+      }
+    ]
+  },
+  {
+    "id": "q53",
+    "type": "unanswerable",
+    "question": "What is the CEO's personal mobile phone number?",
+    "expected": "Insufficient evidence.",
+    "expected_terms": [],
+    "sources": []
+  },
+  {
+    "id": "q54",
+    "type": "unanswerable",
+    "question": "What is the price of the premium subscription in Euros?",
+    "expected": "Insufficient evidence.",
+    "expected_terms": [],
+    "sources": []
+  },
+  {
+    "id": "q55",
+    "type": "unanswerable",
+    "question": "What is the corporate stock ticker symbol?",
+    "expected": "Insufficient evidence.",
+    "expected_terms": [],
+    "sources": []
+  },
+  {
+    "id": "q56",
+    "type": "ambiguous",
+    "question": "What is the timeout?",
+    "expected": "Ask whether the API timeout or a different timeout is intended; API default is 30 seconds if that is intended.",
+    "expected_terms": [],
+    "sources": []
+  },
+  {
+    "id": "q57",
+    "type": "ambiguous",
+    "question": "How long is retention?",
+    "expected": "Clarify retention of logs, backups, customer data, or another record; these have different rules.",
+    "expected_terms": [],
+    "sources": []
+  },
+  {
+    "id": "q58",
+    "type": "lookup",
+    "question": "How long are visitor badges valid?",
+    "expected": "one working day",
+    "expected_terms": [
+      "one working day"
+    ],
+    "sources": [
+      {
+        "document": "facilities.pdf",
+        "section": "Page 1"
+      }
+    ]
+  },
+  {
+    "id": "q59",
+    "type": "lookup",
+    "question": "How far in advance can meeting rooms be booked?",
+    "expected": "14 days",
+    "expected_terms": [
+      "14 days"
+    ],
+    "sources": [
+      {
+        "document": "facilities.pdf",
+        "section": "Page 2"
+      }
+    ]
+  },
+  {
+    "id": "q60",
+    "type": "lookup",
+    "question": "What is the facilities helpdesk identifier?",
+    "expected": "FAC-HELP",
+    "expected_terms": [
+      "FAC-HELP"
+    ],
+    "sources": [
+      {
+        "document": "facilities.pdf",
+        "section": "Page 1"
+      }
+    ]
+  }
+]

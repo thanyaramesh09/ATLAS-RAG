@@ -1,0 +1,9 @@
+<html><head><title>Support playbook</title><style>body {color:red}</style></head><body>
+<h1>Support playbook</h1>
+<h2>Support priorities</h2>
+<p>P1 means total service outage and has a first-response SLA of 15 minutes. P2 means significant customer impact and has a first-response SLA of one hour. P3 means a non-blocking issue and has a first-response SLA of one business day. P4 means a feature request and has a first-response SLA of three business days.</p>
+<h2>Escalation</h2>
+<p>Support agents escalate P1 issues to platform on-call using the INCIDENTS channel. The incident commander provides customer status updates every 30 minutes. The support manager owns P2 escalation. Customer-facing updates must not include internal credentials or private debugging logs.</p>
+<h2>Known errors</h2>
+<p>AUTH_TOKEN_EXPIRED means the session JWT has expired; users should sign in again. ERR_RATE_LIMIT means the client reached its request quota; it should wait for the Retry-After header duration. DB_CONN_TIMEOUT indicates database connection pool exhaustion; contact platform on-call. E_UPLOAD_413 means the file is larger than the gateway upload limit.</p>
+</body></html>
